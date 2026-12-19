@@ -1,0 +1,68 @@
+{
+  "300": {
+    "FragSched": {
+      "mean": 1404.136,
+      "std": 1.984
+    },
+    "LPT": {
+      "mean": 1378.508,
+      "std": 1.876
+    },
+    "HEFT": {
+      "mean": 1729.312,
+      "std": 1.292
+    },
+    "WorkStealing": {
+      "mean": 1706.527,
+      "std": 2.046
+    },
+    "MLCostOnly": {
+      "mean": 1378.634,
+      "std": 1.858
+    }
+  },
+  "600": {
+    "FragSched": {
+      "mean": 1148.38,
+      "std": 2.409
+    },
+    "LPT": {
+      "mean": 1118.468,
+      "std": 2.308
+    },
+    "HEFT": {
+      "mean": 1725.985,
+      "std": 1.306
+    },
+    "WorkStealing": {
+      "mean": 1681.729,
+      "std": 2.774
+    },
+    "MLCostOnly": {
+      "mean": 1118.808,
+      "std": 2.243
+    }
+  },
+  "900": {
+    "FragSched": {
+      "mean": 947.274,
+      "std": 3.331
+    },
+    "LPT": {
+      "mean": 920.932,
+      "std": 3.059
+    },
+    "HEFT": {
+      "mean": 1722.318,
+      "std": 1.312
+    },
+    "WorkStealing": {
+      "mean": 1657.377,
+      "std": 3.741
+    },
+    "MLCostOnly": {
+      "mean": 922.232,
+      "std": 3.153
+    }
+  }
+}

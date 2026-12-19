@@ -1,0 +1,75 @@
+# Ray cluster config for AWS spot instances
+# Usage:
+#   ray up cluster.yaml                        # start cluster
+#   ray submit cluster.yaml experiments/driver.py \
+#       --molecules 200 --n-workers 64 \
+#       --budget 30.0 --deadline 86400         # run experiment
+#   ray down cluster.yaml                      # ALWAYS do this to stop billing
+
+cluster_name: fgcs-scheduler
+
+# Maximum number of workers (each is one c5.4xlarge spot = 16 vCPU, 32GB RAM)
+# 4 workers = 64 vCPUs total, costs ~$0.80/hr at spot price
+max_workers: 4
+
+provider:
+    type: aws
+    region: ap-south-1
+    availability_zone: ap-south-1a,ap-south-1b   # try both AZs for better spot availability
+    cache_stopped_nodes: false  # always terminate to avoid unexpected charges
+
+auth:
+    ssh_user: ubuntu
+
+available_node_types:
+    head_node:
+        resources: {}
+        node_config:
+            InstanceType: m7i-flex.large
+            ImageId: ami-xxxxxxxxxxxxxxx
+            BlockDeviceMappings:
+                - DeviceName: /dev/sda1
+                  Ebs:
+                      VolumeSize: 100
+                      VolumeType: gp3
+
+    worker_node:
+        min_workers: 0
+        max_workers: 4
+        resources: {}
+        node_config:
+            InstanceType: m7i-flex.large
+            ImageId: ami-xxxxxxxxxxxxxxx
+            InstanceMarketOptions:
+                MarketType: spot
+                SpotOptions:
+                    MaxPrice: "0.50"          # never pay more than $0.50/hr per node
+                    SpotInstanceType: one-time
+            BlockDeviceMappings:
+                - DeviceName: /dev/sda1
+                  Ebs:
+                      VolumeSize: 100
+                      VolumeType: gp3
+
+head_node_type: head_node
+
+setup_commands:
+    - sudo apt-get update -q
+    - sudo apt-get install -y -q libxrender1 libxtst6   # RDKit deps
+    - pip install -q ray[default] pyscf rdkit scikit-learn scipy networkx
+    - pip install -q chembl-webresource-client
+
+head_setup_commands: []
+worker_setup_commands: []
+
+# Files to sync to cluster before running
+file_mounts:
+    /home/ubuntu/fgcs: .      # sync entire project
+
+head_start_ray_commands:
+    - ray start --head --port=6379 --object-manager-port=8076
+        --autoscaling-config=~/ray_bootstrap_config.yaml
+
+worker_start_ray_commands:
+    - ray start --address=$RAY_HEAD_IP:6379
+        --object-manager-port=8076

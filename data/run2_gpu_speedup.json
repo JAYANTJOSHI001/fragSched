@@ -1,0 +1,194 @@
+[
+  {
+    "molecule": "aspirin",
+    "fragment": 0,
+    "n_basis": 46,
+    "cpu_hf_time_s": 0.232,
+    "gpu_hf_time_s": 5.7382,
+    "gpu_speedup": 0.04
+  },
+  {
+    "molecule": "aspirin",
+    "fragment": 1,
+    "n_basis": 96,
+    "cpu_hf_time_s": 2.4796,
+    "gpu_hf_time_s": 6.6853,
+    "gpu_speedup": 0.37
+  },
+  {
+    "molecule": "aspirin",
+    "fragment": 2,
+    "n_basis": 50,
+    "cpu_hf_time_s": 0.1964,
+    "gpu_hf_time_s": 5.1857,
+    "gpu_speedup": 0.04
+  },
+  {
+    "molecule": "ibuprofen",
+    "fragment": 0,
+    "n_basis": 96,
+    "cpu_hf_time_s": 2.6949,
+    "gpu_hf_time_s": 6.1272,
+    "gpu_speedup": 0.44
+  },
+  {
+    "molecule": "ibuprofen",
+    "fragment": 1,
+    "n_basis": 76,
+    "cpu_hf_time_s": 0.7938,
+    "gpu_hf_time_s": 5.177,
+    "gpu_speedup": 0.15
+  },
+  {
+    "molecule": "ibuprofen",
+    "fragment": 2,
+    "n_basis": 100,
+    "cpu_hf_time_s": 3.0336,
+    "gpu_hf_time_s": 7.6909,
+    "gpu_speedup": 0.39
+  },
+  {
+    "molecule": "atenolol",
+    "fragment": 0,
+    "n_basis": 72,
+    "cpu_hf_time_s": 0.7131,
+    "gpu_hf_time_s": 5.5429,
+    "gpu_speedup": 0.13
+  },
+  {
+    "molecule": "atenolol",
+    "fragment": 1,
+    "n_basis": 96,
+    "cpu_hf_time_s": 2.5577,
+    "gpu_hf_time_s": 6.7348,
+    "gpu_speedup": 0.38
+  },
+  {
+    "molecule": "atenolol",
+    "fragment": 2,
+    "n_basis": 66,
+    "cpu_hf_time_s": 0.5591,
+    "gpu_hf_time_s": 6.1097,
+    "gpu_speedup": 0.09
+  },
+  {
+    "molecule": "naproxen",
+    "fragment": 0,
+    "n_basis": 156,
+    "cpu_hf_time_s": 9.3208,
+    "gpu_hf_time_s": 12.3729,
+    "gpu_speedup": 0.75
+  },
+  {
+    "molecule": "naproxen",
+    "fragment": 1,
+    "n_basis": 36,
+    "cpu_hf_time_s": 0.1138,
+    "gpu_hf_time_s": 4.5335,
+    "gpu_speedup": 0.03
+  },
+  {
+    "molecule": "naproxen",
+    "fragment": 2,
+    "n_basis": 100,
+    "cpu_hf_time_s": 3.3573,
+    "gpu_hf_time_s": 7.5939,
+    "gpu_speedup": 0.44
+  },
+  {
+    "molecule": "lidocaine",
+    "fragment": 0,
+    "n_basis": 50,
+    "cpu_hf_time_s": 0.1976,
+    "gpu_hf_time_s": 5.1375,
+    "gpu_speedup": 0.04
+  },
+  {
+    "molecule": "lidocaine",
+    "fragment": 1,
+    "n_basis": 132,
+    "cpu_hf_time_s": 6.3292,
+    "gpu_hf_time_s": 9.6061,
+    "gpu_speedup": 0.66
+  },
+  {
+    "molecule": "lidocaine",
+    "fragment": 2,
+    "n_basis": 40,
+    "cpu_hf_time_s": 0.1211,
+    "gpu_hf_time_s": 4.079,
+    "gpu_speedup": 0.03
+  },
+  {
+    "molecule": "simvastatin",
+    "fragment": 0,
+    "n_basis": 122,
+    "cpu_hf_time_s": 5.9397,
+    "gpu_hf_time_s": 9.492,
+    "gpu_speedup": 0.63
+  },
+  {
+    "molecule": "simvastatin",
+    "fragment": 2,
+    "n_basis": 128,
+    "cpu_hf_time_s": 6.2967,
+    "gpu_hf_time_s": 10.3747,
+    "gpu_speedup": 0.61
+  },
+  {
+    "molecule": "rosuvastatin",
+    "fragment": 0,
+    "n_basis": 58,
+    "cpu_hf_time_s": 0.3344,
+    "gpu_hf_time_s": 4.4052,
+    "gpu_speedup": 0.08
+  },
+  {
+    "molecule": "rosuvastatin",
+    "fragment": 1,
+    "n_basis": 68,
+    "cpu_hf_time_s": 0.6328,
+    "gpu_hf_time_s": 12.3615,
+    "gpu_speedup": 0.05
+  },
+  {
+    "molecule": "rosuvastatin",
+    "fragment": 2,
+    "n_basis": 38,
+    "cpu_hf_time_s": 0.1242,
+    "gpu_hf_time_s": 4.4962,
+    "gpu_speedup": 0.03
+  },
+  {
+    "molecule": "atorvastatin",
+    "fragment": 0,
+    "n_basis": 58,
+    "cpu_hf_time_s": 0.3177,
+    "gpu_hf_time_s": 4.4647,
+    "gpu_speedup": 0.07
+  },
+  {
+    "molecule": "atorvastatin",
+    "fragment": 1,
+    "n_basis": 32,
+    "cpu_hf_time_s": 0.1075,
+    "gpu_hf_time_s": 4.8541,
+    "gpu_speedup": 0.02
+  },
+  {
+    "molecule": "atorvastatin",
+    "fragment": 2,
+    "n_basis": 96,
+    "cpu_hf_time_s": 2.4557,
+    "gpu_hf_time_s": 7.2325,
+    "gpu_speedup": 0.34
+  },
+  {
+    "molecule": "atorvastatin",
+    "fragment": 3,
+    "n_basis": 80,
+    "cpu_hf_time_s": 0.8689,
+    "gpu_hf_time_s": 6.2106,
+    "gpu_speedup": 0.14
+  }
+]

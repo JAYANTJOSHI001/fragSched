@@ -1,0 +1,35 @@
+# FragSched — Python dependencies
+# Tested on Python 3.10+
+#
+# Install (CPU-only, local testing):
+#   pip install -r requirements.txt
+#
+# Install (AWS cluster / full experiments):
+#   pip install -r requirements.txt
+#   pip install ray[default]          # includes dashboard and autoscaler
+#
+# Note: RDKit is best installed via conda on some platforms:
+#   conda install -c conda-forge rdkit
+#   OR: pip install rdkit  (wheels available for Python 3.9–3.12)
+
+# Distributed execution
+ray[default]>=2.9.0
+
+# Quantum chemistry
+pyscf>=2.5.0
+
+# Cheminformatics
+rdkit>=2023.9.5
+
+# Machine learning (online ridge regression predictor)
+scikit-learn>=1.4.0
+numpy>=1.26.0
+
+# Scientific computing
+scipy>=1.12.0
+
+# Molecular graph utilities (used by fragmenters)
+networkx>=3.2.0
+
+# ChEMBL API (optional — only needed to fetch new molecules)
+chembl-webresource-client>=0.10.8
